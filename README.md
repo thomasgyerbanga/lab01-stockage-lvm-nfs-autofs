@@ -14,6 +14,7 @@ Client : AutoFS -> /mnt/nfs/data
 
 ## Verification
 - server:lvs, exportfs -v, ls /mnt/nfs/data
+  
 -client:showmount -e 192.168.122.151, ls -lh /home/export/data/alice /home/export/data/debo
 
 ## Preuves - Captures
